@@ -1,0 +1,12 @@
+{
+  "itemGroup.explorerscharts": "Explorer's Charts Tab",
+  "block.explorerscharts.example_block": "Explorer's Charts Block",
+  "item.explorerscharts.example_item": "Explorer's Charts Item",
+  "explorerscharts.configuration.title": "Explorer's Charts Mod Configs",
+  "explorerscharts.configuration.section.explorerscharts.common.toml": "Explorer's Charts Configs",
+  "explorerscharts.configuration.section.explorerscharts.common.toml.title": "Explorer's Charts Configs",
+  "explorerscharts.configuration.items": "Item List",
+  "explorerscharts.configuration.logDirtBlock": "Log Dirt Block",
+  "explorerscharts.configuration.magicNumberIntroduction": "Magic Number Text",
+  "explorerscharts.configuration.magicNumber": "Magic Number"
+}
